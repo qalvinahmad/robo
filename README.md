@@ -1,0 +1,33 @@
+<p align="center"><img src="assets/icon.svg" width="96" height="96" alt="Robo icon"></p>
+<h1 align="center">Robo</h1>
+<p align="center">Learn reasoning and robotics by trying things.</p>
+
+<p align="center"><img src="assets/screen-1.png" width="820" alt="Arranging blocks with the arm"></p>
+
+> Everything is a browser simulation. No real robot is controlled and no data is sent.
+
+## Features
+
+- 9 lessons and 43 exercises in two tracks, Reasoning and Robotics
+- A 3D robot arm carries out the plan the learner makes
+- Workshop mode: give the robot a goal and inspect its plan
+- Spaced review of exercises answered wrong
+
+## Screens
+
+<p align="center">
+<img src="assets/screen-2.png" width="410" alt="Workshop">
+<img src="assets/screen-3.png" width="410" alt="Lesson map">
+</p>
+
+<p align="center">
+<img src="assets/screen-4.png" width="250" alt="Workshop on a phone">
+</p>
+
+## Stack
+
+React, TypeScript, Three.js.
+
+## Source
+
+The code is in a private repository.
