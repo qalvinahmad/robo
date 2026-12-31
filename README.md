@@ -6,6 +6,8 @@
 
 > Everything is a browser simulation. No real robot is controlled and no data is sent.
 
+**[Live demo](https://robo-alpha-five.vercel.app)**
+
 ## Features
 
 - 9 lessons and 43 exercises in two tracks, Reasoning and Robotics
