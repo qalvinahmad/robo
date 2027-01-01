@@ -11,22 +11,24 @@ Robo teaches reasoning and robotics by trying things. It has 9 lessons and 43 ex
 
 ## Try it
 
-- Open the [live demo](https://robo-alpha-five.vercel.app) in a browser.
+- Open [Robo](https://robo-alpha-five.vercel.app) in a browser.
 - Watch the [promo video](../assets/demo.mp4).
 - See the screenshots in the [README](../README.md).
 
 ## Features
 
 - 9 lessons and 43 exercises in two tracks, Reasoning and Robotics
+- Six kinds of question to try on the front page, without opening a lesson
 - A 3D robot arm carries out the plan the learner makes
 - Workshop mode: give the robot a goal and inspect its plan
 - Spaced review of exercises answered wrong
+- Search across lessons and pages, in English and Indonesian
 
 ## Platforms and technology
 
 | | |
 |---|---|
-| Version | 0.1.0 |
+| Version | 0.2.0 |
 | Category | Education |
 | Platforms | Web |
 | Built with | React, TypeScript, Three.js |
